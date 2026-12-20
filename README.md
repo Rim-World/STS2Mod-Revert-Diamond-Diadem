@@ -7,7 +7,7 @@ Reverts the effect of the Ancient relic "Diamond Diadem" from the v0.111 behavio
 - 当前版本：`1.0.0`
 - 运行平台：PC（Windows），《杀戮尖塔 2》`0.109.0` 及以上
 - 前置依赖：`STS2-RitsuLib` ≥ `0.5.15`
-- 开源协议：MIT
+- 许可：MITNC-1.0（MIT + No Claude，见 [LICENSE](LICENSE)）
 
 ## 功能
 
@@ -97,8 +97,12 @@ STS2Mod-回调头冠/
 - 感谢 RitsuLib 制作者提供的开源框架与文档；
 - 本 mod 的调研与实现过程中使用了大语言模型辅助，工具署名与评价保留在 `description/回调头冠_中文.md` §⑥。
 
-## 开源地址
+## 仓库地址
 
 <https://github.com/Rim-World/STS2Mod-Revert-Diamond-Diadem>
 
 问题反馈与建议可在仓库 Issue 区或创意工坊评论区提出。
+
+## 许可
+
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，许可证全文见 [LICENSE](LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
