@@ -17,17 +17,19 @@ import json
 import sys
 from pathlib import Path
 
-SRC_ROOT = Path(r"C:/Users/<用户名>/Desktop/Mod/STS2-Reference/1.STS2-107Reference/localization")
-OUT_ROOT = Path(__file__).resolve().parent.parent / "src/RevertDiamondDiadem/RevertDiamondDiadem/localization"
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+MOD_ROOT = PROJECT_ROOT.parent
+SRC_ROOT = MOD_ROOT / "STS2-Reference" / "01-References" / "STS2" / "v0.107.1" / "localization"
+OUT_ROOT = PROJECT_ROOT / "9.SRC" / "RevertDiamondDiadem" / "RevertDiamondDiadem" / "localization"
 
 LANGS = ["deu", "eng", "esp", "fra", "ind", "ita", "jpn", "kor",
          "pol", "ptb", "rus", "spa", "tha", "tur", "zhs", "zht"]
 
 FALLBACK = "eng"
 
-# 107 官方语言白名单（依据 1.STS2-107Reference/filelist.txt 解包清单实证：14 种，无 ind/zht）。
-# 参考目录 localization/ 下混有从 111 复制来的 ind/zht 文件（MD5 与 111 解包一致），
-# 白名单之外的语言一律不读参考目录，防止把 111 文案当成 107 文案用掉。
+# 107 官方语言白名单（依据 01-References/STS2/v0.107.1/filelist.txt 解包清单实证：14 种，无 ind/zht）。
+# 参考目录曾混有从 111 复制来的 ind/zht 文件（MD5 与 111 解包一致），
+# 这两个目录已于 2026-12-22 移至 02-Other-Archives/Unattributed/；白名单之外的语言仍不读取。
 OFFICIAL_107_LANGS = {"deu", "eng", "esp", "fra", "ita", "jpn", "kor",
                       "pol", "ptb", "rus", "spa", "tha", "tur", "zhs"}
 

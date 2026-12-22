@@ -12,6 +12,7 @@
 
 ## 使用注意
 
-- 两个生成类脚本（`gen-blank-icon.py`、`extract-diadem-localization.py`）的输出路径以脚本自身位置为基准、按整理前的 `src/RevertDiamondDiadem/` 布局推算。仓库整理到 `9.SRC/` 后脚本内容未作改动以保持代码原样，直接运行会指向不存在的 `TOOLS/src/...`；如需复用，请先按当前布局调整输出路径常量，或在临时副本中修改后再执行。
+- `gen-blank-icon.py` 的输出路径以脚本自身位置为基准、按整理前的 `src/RevertDiamondDiadem/` 布局推算。仓库整理到 `9.SRC/` 后脚本内容未作改动，直接运行会指向不存在的 `TOOLS/src/...`；如需复用，请先按当前布局调整输出路径常量，或在临时副本中修改后再执行。
+- `extract-diadem-localization.py` 已在 2026-12-22 更新参考库路径，并把输出根目录改为 `9.SRC/RevertDiamondDiadem/RevertDiamondDiadem/localization/`。
 - `pck-tool.py` 的输入输出全部来自命令行参数，不受目录整理影响。
 - 调用 `pck-tool.py` 提取游戏资源时，请从自己的游戏安装目录读取，提取产物属于过程文件，应放入 `TMP/02-缓存与临时/`。
